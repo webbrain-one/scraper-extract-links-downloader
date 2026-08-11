@@ -1,3 +1,5 @@
+
+
 # Web Scraping Pipeline
 
 Pipeline de scripts Python para extraer y descargar archivos desde sitios web con protecciones anti-bot.
@@ -71,9 +73,9 @@ LINKS_DIR = r"C:\contenido\links"     # Carpeta con archivos TXT
 DOWNLOAD_DIR = r"C:\contenido\descarga" # Carpeta de descargas
 ```
 
-Para sitios con verificacion, modificar la cookie en la sesion:
+Para sitios con verificacion, modificar la cookie en la sesion (ejemplo de `04_downloader_batch.py`):
 ```python
-session.cookies.set('cookieName', 'value', domain='www.sitio.com', path='/')
+session.cookies.set('justiceGovAgeVerified', 'true', domain='www.justice.gov', path='/')
 ```
 
 ## Uso
